@@ -23,10 +23,10 @@ Polearms can be crafted using 2 sticks and an ingot appropritate to the material
 
 |   |   | X |
 | - | - | - |
-|   | ![](images/item/stick.png) |   |
-| ![](images/item/stick.png) |   |   |
+|   | ![Stick](images/item/stick.png) |   |
+| ![Stick](images/item/stick.png) |   |   |
 
 
-X = Cobblestone, ![](images/item/iron_ingot.png) Iron Ingot, ![](images/item/gold_ingot.png) Gold Ingot, ![](images/item/diamond.png) Diamond
+X = Cobblestone, ![Iron Ingot](images/item/iron_ingot.png), ![Gold Ingot](images/item/gold_ingot.png), ![Diamond](images/item/diamond.png)
 
 * Netherite Polearms have to be created in the smithing table from a diamond polearm and a Netherite Ingot.
