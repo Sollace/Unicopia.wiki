@@ -21,7 +21,7 @@ The extra distance they give also makes it possible for tribes other than Earth 
 
 Polearms can be crafted using 2 sticks and an ingot appropritate to the material.
 
-|   |   | X |   |   |
+|   |   | ![Planks](images/item/planks.png "Planks - Any Type") |   |   |
 | - | - | - | - | - |
 |   | ![Stick](images/item/stick.png "Stick") |   | ![->][crafting_arrow] | ![Wooden Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/wooden_polearm.png "Wooden Polearm") |
 | ![Stick](images/item/stick.png "Stick") |   |   |   |   |
