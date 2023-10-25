@@ -1,4 +1,6 @@
-Welcome to the Unicopia wiki!
+![Banner](https://github-production-user-asset-6210df.s3.amazonaws.com/6429283/244022981-71021d60-e698-4ca0-88ae-bfa71be39cc6.png)
+
+# Welcome to the Unicopia wiki!
 
 -------------------------------------------
 
