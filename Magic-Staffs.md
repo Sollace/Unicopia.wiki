@@ -53,6 +53,7 @@ The second one is you can "borrow" one. A blank staff can be use on players and 
 | Sekeleton Horse | Catapult     |
 | Twittermite     | Light        |
 
+> [!NOTE]
 > Upon stealing a mob's magic, they will be afflicted with frostbite
 
 ### Casting
@@ -61,6 +62,7 @@ To use a magic staff, you start by equipping it in your main hand and holding ri
 
 A fully-charged staff has a maximum of 3 charges before you have to refill it.
 
+> [!NOTE]
 > It is possible to _overcharge_ a staff by holding right-click for too long. It will begin to overload when it starts producing smoke and if you continue to charge it beyond that point, the staff may go off unexpectedly, dealing damage to the player.
 
 #### Spell Effects
