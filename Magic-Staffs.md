@@ -12,7 +12,7 @@ Magic staffs can be crafted from a gemstone of any kind. The ones most non-spell
 
    |   |   | ![Gemstone][gemstone] |   |   |
    | - | - | - | - | - |
-   |   | ![Stick][stick] |   | -> | ![Magic Staff][magic_staff] |
+   |   | ![Stick][stick] |   | ![->][crafting_arrow] | ![Magic Staff][magic_staff] |
    | ![Stick][stick] |   |   |   |   |
 
 
@@ -71,3 +71,4 @@ When cast through a magic staff, most of the spells will function as if they wer
 [stick]: images/item/stick.png "Stick"
 [gemstone]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/gemstone.png "Gemstone"
 [magic_staff]: images/mod/magic_staff.png "Magic Staff"
+[crafting_arrow]: images/recipe_grid/crafting_arrow.png "Crafting"
