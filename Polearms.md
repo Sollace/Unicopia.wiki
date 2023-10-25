@@ -23,29 +23,30 @@ Polearms can be crafted using 2 sticks and an ingot appropritate to the material
 
 |   |   | X |   |   |
 | - | - | - | - | - |
-|   | ![Stick](images/item/stick.png "Stick") |   | -> | ![Wooden Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/wooden_polearm.png "Wooden Polearm") |
+|   | ![Stick](images/item/stick.png "Stick") |   | ![->][crafting_arrow] | ![Wooden Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/wooden_polearm.png "Wooden Polearm") |
 | ![Stick](images/item/stick.png "Stick") |   |   |   |   |
 
 |   |   | ![Cobblestone](images/item/cobble.png "Cobblestone") |   |   |
 | - | - | - | - | - |
-|   | ![Stick](images/item/stick.png "Stick") |   | -> | ![Stone Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/stone_polearm.png "Stone Polearm") |
+|   | ![Stick](images/item/stick.png "Stick") |   | ![->][crafting_arrow] | ![Stone Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/stone_polearm.png "Stone Polearm") |
 | ![Stick](images/item/stick.png "Stick") |   |   |   |   |
 
 |   |   | ![Iron Ingot](images/item/iron_ingot.png "Iron Ingot") |   |   |
 | - | - | - | - | - |
-|   | ![Stick][stick] |   | -> | ![Iron Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/iron_polearm.png "Iron Polearm") |
+|   | ![Stick][stick] |   | ![->][crafting_arrow] | ![Iron Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/iron_polearm.png "Iron Polearm") |
 | ![Stick][stick] |   |   |   |   |
 
 |   |   | ![Gold Ingot](images/item/gold_ingot.png "Gold Ingot") |   |   |
 | - | - | - | - | - |
-|   | ![Stick][stick] |   | -> | ![Golden Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/golden_polearm.png "Golden Polearm") |
+|   | ![Stick][stick] |   | ![->][crafting_arrow] | ![Golden Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/golden_polearm.png "Golden Polearm") |
 | ![Stick][stick] |   |   |   |   |
 
 |   |   | ![Diamond](images/item/diamond.png "Diamond") |   |   |
 | - | - | - | - | - |
-|   | ![Stick][stick] |   | -> | ![Diamond Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/diamond_polearm.png "Diamond Polearm") |
+|   | ![Stick][stick] |   | ![->][crafting_arrow] | ![Diamond Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/diamond_polearm.png "Diamond Polearm") |
 | ![Stick][stick] |   |   |   |   |
 
 * Netherite Polearms have to be created in the smithing table from a diamond polearm and a Netherite Ingot.
 
 [stick]: images/item/stick.png "Stick"
+[crafting_arrow]: images/recipe_grid/crafting_arrow.png "Crafting"
