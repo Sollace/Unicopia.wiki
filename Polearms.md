@@ -33,17 +33,19 @@ Polearms can be crafted using 2 sticks and an ingot appropritate to the material
 
 |   |   | ![Iron Ingot](images/item/iron_ingot.png "Iron Ingot") |   |   |
 | - | - | - | - | - |
-|   | ![Stick](images/item/stick.png "Stick") |   | -> | ![Iron Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/iron_polearm.png "Iron Polearm") |
-| ![Stick](images/item/stick.png "Stick") |   |   |   |   |
+|   | ![Stick][stick] |   | -> | ![Iron Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/iron_polearm.png "Iron Polearm") |
+| ![Stick][stick] |   |   |   |   |
 
 |   |   | ![Gold Ingot](images/item/gold_ingot.png "Gold Ingot") |   |   |
 | - | - | - | - | - |
-|   | ![Stick](images/item/stick.png "Stick") |   | -> | ![Golden Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/golden_polearm.png "Golden Polearm") |
-| ![Stick](images/item/stick.png "Stick") |   |   |   |   |
+|   | ![Stick][stick] |   | -> | ![Golden Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/golden_polearm.png "Golden Polearm") |
+| ![Stick][stick] |   |   |   |   |
 
 |   |   | ![Diamond](images/item/diamond.png "Diamond") |   |   |
 | - | - | - | - | - |
-|   | ![Stick](images/item/stick.png "Stick") |   | -> | ![Diamond Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/diamond_polearm.png "Diamond Polearm") |
-| ![Stick](images/item/stick.png "Stick") |   |   |   |   |
+|   | ![Stick][stick] |   | -> | ![Diamond Polearm](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/diamond_polearm.png "Diamond Polearm") |
+| ![Stick][stick] |   |   |   |   |
 
 * Netherite Polearms have to be created in the smithing table from a diamond polearm and a Netherite Ingot.
+
+[stick]: images/item/stick.png "Stick"
