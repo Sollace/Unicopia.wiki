@@ -22,7 +22,7 @@ There are two ways to find jars in your world:
    
    | G | P | G |   |   |
    | - | - | - | - | - |
-   | G |   | G | -> | ![Empty Jar][empty_jar] |
+   | G |   | G | ![->][crafting_arrow] | ![Empty Jar][empty_jar] |
    | G | G | G |   |   |
 
 ## Rain/Storm cloud Jars
@@ -49,8 +49,9 @@ The earth ponies saw lightning jars and said "hold my apples". These jars are th
 
    | ![Cooked Zap Apple][cooked_zap_apple] | ![Cooked Zap Apple][cooked_zap_apple] | ![Cooked Zap Apple][cooked_zap_apple] |   |   |
    | - | - | - | - | - |
-   | ![Cooked Zap Apple][cooked_zap_apple] | ![Cooked Zap Apple][cooked_zap_apple] | ![Cooked Zap Apple][cooked_zap_apple] | -> | ![Zap Apple Jam Jar](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/zap_apple_jam_jar.png "Zap Apple Jam Jar") |
+   | ![Cooked Zap Apple][cooked_zap_apple] | ![Cooked Zap Apple][cooked_zap_apple] | ![Cooked Zap Apple][cooked_zap_apple] | ![->][crafting_arrow] | ![Zap Apple Jam Jar](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/zap_apple_jam_jar.png "Zap Apple Jam Jar") |
    |   | ![Empty Jar][empty_jar] |   |   |   |
 
 [cooked_zap_apple]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple"
 [empty_jar]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/empty_jar.png "Empty Jar"
+[crafting_arrow]: images/recipe_grid/crafting_arrow.png "Crafting"
