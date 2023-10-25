@@ -43,12 +43,12 @@ Obtaining lightning jars is not restricted exclusively to pegasi. To create one,
 
 The earth ponies saw lightning jars and said "hold my apples". These jars are the product of an earth pony cramming all of their zap apples into a jar until it turned into jam. Throwing a zap apple jam jar has the exact same effect as throwing a lightning jar, but it's pretty wasteful all things considered if you take into account you could just as well be eating the jam on toast instead.
 
-### Crafting
+### Obtaining
 
-   | A | A | A |
+1. Crafting
+
+   | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") |
    | - | - | - |
-   | A | A | A |
-   |   | U |   |
+   | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") |
+   |   | ![Empty Jar](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/empty_jar.png "Empty Jar") |   |
 
-U - Empty Jar
-A - Cooked Zap Apple
