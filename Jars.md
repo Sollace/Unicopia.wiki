@@ -20,10 +20,10 @@ There are two ways to find jars in your world:
 
    You can craft an empty jar from 7 pieces of glass (in the shape of a jar) and 1 block of planks (to act as the stopper)
    
-   | G | P | G |
-   | - | - | - |
-   | G |   | G |
-   | G | G | G |
+   | G | P | G |   |   |
+   | - | - | - | - | - |
+   | G |   | G | -> | ![Empty Jar](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/empty_jar.png "Empty Jar") |
+   | G | G | G |   |   |
 
 ## Rain/Storm cloud Jars
 
@@ -47,8 +47,8 @@ The earth ponies saw lightning jars and said "hold my apples". These jars are th
 
 1. Crafting
 
-   | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") |
-   | - | - | - |
-   | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") |
-   |   | ![Empty Jar](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/empty_jar.png "Empty Jar") |   |
+   | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") |   |   |
+   | - | - | - | - | - |
+   | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | ![Cooked Zap Apple](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple") | -> | ![Zap Apple Jam Jar](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/zap_apple_jam_jar.png "Zap Apple Jam Jar") |
+   |   | ![Empty Jar](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/empty_jar.png "Empty Jar") |   |   |   |
 
