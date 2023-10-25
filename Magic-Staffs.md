@@ -65,7 +65,7 @@ A fully-charged staff has a maximum of 3 charges before you have to refill it.
 
 #### Spell Effects
 
-When cast through a magic staff, most of the spells will function as if they were fired by a unicorn using their "Magic Missile" ability. Some exceptions exist, though. For more details on how each spell behaves when cast using a staff, please refer to their respective section on [Magic Spells](/Magic_Spells]
+When cast through a magic staff, most of the spells will function as if they were fired by a unicorn using their "Magic Missile" ability. Some exceptions exist, though. For more details on how each spell behaves when cast using a staff, please refer to their respective section on [magic and spellcasting](/Magic-&-Spell-Casting)
 
 
 [stick]: images/item/stick.png "Stick"
