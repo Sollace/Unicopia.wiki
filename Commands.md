@@ -149,8 +149,11 @@ Permission Level: 2
 Usage:
 
 1. `/unicopia disguise [target]`
+
    Removes the target player's disguise disguise
-2. `/unicopia disguise <target> <new disguise>
+
+2. `/unicopia disguise <target> <new disguise>`
+
    Changes the appearance of the target player to that of the specified entity type or player name
 
 | Argument       | Required | Type        | Default Value    | Allowed Values | Description |
