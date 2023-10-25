@@ -20,10 +20,10 @@ There are two ways to find jars in your world:
 
    You can craft an empty jar from 7 pieces of glass (in the shape of a jar) and 1 block of planks (to act as the stopper)
    
-   | G | P | G |   |   |
+   | ![Glass][glass] | ![Planks][planks] | ![Glass][glass] |   |   |
    | - | - | - | - | - |
-   | G |   | G | ![->][crafting_arrow] | ![Empty Jar][empty_jar] |
-   | G | G | G |   |   |
+   | ![Glass][glass] |   | ![Glass][glass] | ![->][crafting_arrow] | ![Empty Jar][empty_jar] |
+   | ![Glass][glass] | ![Glass][glass] | ![Glass][glass] |   |   |
 
 ## Rain/Storm cloud Jars
 
@@ -55,3 +55,5 @@ The earth ponies saw lightning jars and said "hold my apples". These jars are th
 [cooked_zap_apple]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/cooked_zap_apple.png "Cooked Zap Apple"
 [empty_jar]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/empty_jar.png "Empty Jar"
 [crafting_arrow]: images/recipe_grid/crafting_arrow.png "Crafting"
+[glass]: images/item/glass.png "Glass"
+[planks]: images/item/planks.png "Planks - Any Type"
