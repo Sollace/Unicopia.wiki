@@ -1,3 +1,5 @@
+**Current to Version: 1.2.0**
+
 # Bangle of Comradery
 
 The Bangle of Comradery is a simple strap that can be worn by players in either of their wrists. They can be dyed different colours, or made to glow by adding glowstone dust.
