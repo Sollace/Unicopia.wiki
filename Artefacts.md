@@ -84,8 +84,8 @@ As of 1.2.0, the Crystal Heart's altar accepts any blocks from the `unicopia:cry
 
 <div align="center">
 
-| Category | Block Name |
-| -------- | ---------- |
+| Block Tag | Block Name |
+| --------- | ---------- |
 | `unicopia:crystal_heart_base` | <ul><li>minecraft:diamond_block</li><li>minecraft:quartz_block</li><li>minecraft:quartz_bricks</li><li>minecraft:quartz_slab</li><li>minecraft:quartz_stairs</li><li>minecraft:quartz_pillar</li><li>minecraft:smooth_quartz</li><li>minecraft:smooth_quartz_slab</li><li>minecraft:smooth_quartz_stairs</li><li>minecraft:chiseled_quartz_block</li><li>minecraft:amethyst_block</li><li>minecraft:netherite_block</li><li>minecraft:emerald_block</li></ul> |
 | `unicopia:crystal_heart_ornament` | <ul><li>minecraft:end_rod</li></ul> |
 
