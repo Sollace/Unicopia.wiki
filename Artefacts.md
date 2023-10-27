@@ -103,6 +103,46 @@ If you're able to successfully fend of enemies, damaged crystal hearts will slow
 
 # Wings of Icarus
 
+The Wings of Icarus were an early attempt by the unicorn tribe to try and give themselves the same abilities as the pegasi.
+
+## Using
+
+They are a magical amulet that when worn, creates a projection of magical wings on the wearer., which grants them the ability to fly like a pegasus for limited time. It has a set duration and charge, and the physical form of the amulet degrades over time so one has to be cautious when using it.
+
+When the amulet is close to running out of energy or is in the process of breaking, it wil emit a warning sound to the wearer to indicate that they have to find ground. If the wearer fails to do so, the amulet may break and become ineffective.
+
+Once an amulet has exhausted its energy supply the only way to recharge it is, as a Unicorn, it refill it with their mana by right-clicking.
+As a non-unicorn, other tribes without magical abilities need to find [another way](#Grogrars-bell) to get the energy they need.
+
+## Obtaining
+
+1. Crafting
+
+To craft this amulet, you need to first find a [gemstone](../Materials#Gemstone) and two [golden wings](../Materials#Golden-Wing) crafted from [golden feathers](../Materials#Golden-Feather). Crafting all three together in a crafting table will yield one Wings of Icarus with an initial half charge.
+
+   | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] |   |   |
+   | - | - | - | - | - |
+   | ![Golden Nugget][gold_nugget] | ![Pegasus Feather][pegasus_feather] | ![Golden Nugget][gold_nugget] | ![->][crafting_arrow] | ![Golden Feather][golden_feather] |
+   | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] |   |   |
+
+   | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] |   |   |
+   | - | - | - | - | - |
+   | ![Golden Feather][golden_feather] | ![Gemstone][gemstone] | ![Golden Feather][golden_feather] | ![->][crafting_arrow] | ![Golden Wing][golden_wing] |
+   | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] |   |   |
+
+   |   | <img height="16" /> |   |   |   |
+   | - | - | - | - | - |
+   | ![Golden Wing][golden_wing] | ![Gemstone][gemstone] | ![Golden Wing][golden_wing] | ![->][crafting_arrow] | ![Wings of Icarus][pegasus_amulet] |
+   | <img height="16" /> |   |   |   |   |
+
+[pegasus_feather]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/pegasus_feather.png "Pegasus or Gryphon Feather"
+[gold_nugget]: images/item/gold_nugget.png "Golden Nugget"
+[golden_feather]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/golden_feather.png "Golden Feather"
+[golden_wing]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/golden_wing.png "Golden Wing"
+[gemstone]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/gemstone.png "Gemstone"
+[pegasus_amulet]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/pegasus_amulet.png "Wings of Icarus"
+[gemstone]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/gemstone.png "Gemstone"
+
 # Dragon Breath Scroll
 
 # Grogar's Bell
