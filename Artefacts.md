@@ -120,20 +120,30 @@ As a non-unicorn, other tribes without magical abilities need to find [another w
 
 To craft this amulet, you need to first find a [gemstone](../Materials#Gemstone) and two [golden wings](../Materials#Golden-Wing) crafted from [golden feathers](../Materials#Golden-Feather). Crafting all three together in a crafting table will yield one Wings of Icarus with an initial half charge.
 
+<table>
+<tr><td>
+
    | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] |   |   |
    | - | - | - | - | - |
    | ![Golden Nugget][gold_nugget] | ![Pegasus Feather][pegasus_feather] | ![Golden Nugget][gold_nugget] | ![->][crafting_arrow] | ![Golden Feather][golden_feather] |
    | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] | ![Golden Nugget][gold_nugget] |   |   |
+
+</td><td>
 
    | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] |   |   |
    | - | - | - | - | - |
    | ![Golden Feather][golden_feather] | ![Gemstone][gemstone] | ![Golden Feather][golden_feather] | ![->][crafting_arrow] | ![Golden Wing][golden_wing] |
    | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] | ![Golden Feather][golden_feather] |   |   |
 
+</td><td>
+
    |   | <img height="16" /> |   |   |   |
    | - | - | - | - | - |
    | ![Golden Wing][golden_wing] | ![Gemstone][gemstone] | ![Golden Wing][golden_wing] | ![->][crafting_arrow] | ![Wings of Icarus][pegasus_amulet] |
    | <img height="16" /> |   |   |   |   |
+
+</td></tr>
+</table>
 
 [pegasus_feather]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/pegasus_feather.png "Pegasus or Gryphon Feather"
 [gold_nugget]: images/item/gold_nugget.png "Golden Nugget"
