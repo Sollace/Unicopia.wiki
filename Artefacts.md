@@ -29,7 +29,7 @@ Unicorns can also take their allies with them using their group teleport ability
 
 | ![Bangle of Comradery][friendship_bracelet] | ![G][glowstone_dust]  | <img width="16px" /> |   |   |
 | - | - | - | -- | - |
-|   |   |   | ![->][crafting_arrow] | ![Bangle of Comradery (Glowing)][https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/friendship_bracelet.png "Bangle of Comradery (Glowing)"] |
+|   |   |   | ![->][crafting_arrow] | !["Bangle of Comradery (Glowing)"](https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/item/friendship_bracelet.png "Bangle of Comradery (Glowing)") |
 | <img height="16px" /> |   |   |   |   |
 
 </div>
