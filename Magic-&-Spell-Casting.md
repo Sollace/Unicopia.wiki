@@ -15,7 +15,7 @@ The teleportation spell acts as an ability and can be trigerred using your terti
 
 Both consume mana, which you can learn more about in its specific section (TODO).
 
-Without going any further into the magic system, these are your abilities. You're encouraged to experiment with them, try sneaking whilst teleporting, and see how far you can go, or pair it with the [Bangle of Comradery](../Artefacts#Bangle-of-comradery), but if you need or want to explore further to find out what is _possible_, keep reading.
+Without going any further into the magic system, these are your abilities. You're encouraged to experiment with them, try sneaking whilst teleporting, and see how far you can go, or pair it with the [Bangle of Comradery](Artefacts#Bangle-of-comradery), but if you need or want to explore further to find out what is _possible_, keep reading.
 
 ### Part 1.A: A Unicorn and their Spellbook
 
