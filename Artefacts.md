@@ -112,7 +112,7 @@ They are a magical amulet that when worn, creates a projection of magical wings 
 When the amulet is close to running out of energy or is in the process of breaking, it wil emit a warning sound to the wearer to indicate that they have to find ground. If the wearer fails to do so, the amulet may break and become ineffective.
 
 Once an amulet has exhausted its energy supply the only way to recharge it is, as a Unicorn, it refill it with their mana by right-clicking.
-As a non-unicorn, other tribes without magical abilities need to find [another way](#Grogrars-bell) to get the energy they need.
+As a non-unicorn, other tribes without magical abilities need to find [another way](#Grogars-bell) to get the energy they need.
 
 ## Obtaining
 
