@@ -64,7 +64,7 @@ Placing items closer to the center increases the amount of that item's traits th
 
 ## Part 3: Traits
 
-See [Table of Item Traits](../Spell-Traits#All-Item-Traits) for a cheat-sheet of item traits.
+See [Table of Item Traits](Spell-Traits#All-Item-Traits) for a cheat-sheet of item traits.
 
 Traits are a similar concept to the "elements" introduced by mods like Equivalent Exchange. If you've played those mods before, then you may already know how this works. If you haven't, or you haven't played with such a system in a while, it may appear confusing at first but it's very simple.
 
