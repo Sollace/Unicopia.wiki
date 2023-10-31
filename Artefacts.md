@@ -47,7 +47,7 @@ The Crystal Heart is a large, magically-enfused crystal in the shape of a giant 
 
 1. Crafting
 
-The crystal heart has to be crafted by placing [crystal shards](../Materials#Crystal-Shard) in a heart-shape in the crafting table.
+The crystal heart has to be crafted by placing [crystal shards](Materials#Crystal-Shard) in a heart-shape in the crafting table.
 
 <div align="center">
 
@@ -118,7 +118,7 @@ As a non-unicorn, other tribes without magical abilities need to find [another w
 
 1. Crafting
 
-   To craft this amulet, you need to first find a [gemstone](../Materials#Gemstone) and two [golden wings](../Materials#Golden-Wing) crafted from [golden feathers](../Materials#Golden-Feather).
+   To craft this amulet, you need to first find a [gemstone](Materials#Gemstone) and two [golden wings](Materials#Golden-Wing) crafted from [golden feathers](Materials#Golden-Feather).
 
    Crafting all three together in a crafting table will yield one Wings of Icarus with an initial half charge.
 
