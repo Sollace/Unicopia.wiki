@@ -13,6 +13,9 @@ Traits belong to different groups, which affects their alignment (how much corru
 
 ## All Item Traits
 
+<details>
+<summary>Unicopia's Items</summary>
+
 ### Unicopia's Items
 
 | Item ID(s)                    | Traits                                       | Item ID(s)                                                                         | Traits                             |
@@ -41,7 +44,12 @@ Traits belong to different groups, which affects their alignment (how much corru
 | Juice                         | ![chaos] -x1 ![darkness] -x9                 | Weird Rock                                                                         | ![earth] x16 ![chaos] x9           |
 | Burned Juice                  | ![chaos] -x1 ![darkness] -x19                | Rock Stew                                                                          | ![earth] x9 ![chaos] x16           |
 
+</details>
+
 ### Vanilla Items
+
+<details>
+<summary>Overworld items</summary>
 
 #### Overworld Items
 
@@ -160,8 +168,13 @@ Traits belong to different groups, which affects their alignment (how much corru
 | `minecraft:items/overworld/weapons` |
 | Sword (all variants)<br>Trident<br>Crossbow | ![order] -x2 ![kindness] -x8 ![blood] x2 |
 
+</details>
 
 #### Underworld Items
+
+
+<details>
+<summary>Overworld Blocks</summary>
 
 #### Overworld Blocks
 
@@ -210,6 +223,11 @@ Traits belong to different groups, which affects their alignment (how much corru
 | `minecraft:blocks/overworld/unusual_materials_from_ground` |
 | Purpur (block, slab, pillar, stairs) | ![earth] x1 ![chaos] x8 |
 
+</details>
+
+<details>
+<summary>Underworld Blocks</summary>
+
 #### Underworld Blocks
 
 | Item ID(s)                    | Traits                                       |
@@ -231,6 +249,7 @@ Traits belong to different groups, which affects their alignment (how much corru
 | `minecraft:blocks/underworld/rocks_and_rock_derived` |
 | Blackstone (block, slab, stairs, wall)<br>Polished Blackstone (block, slab, stairs, wall, bricks)<br>Cracked Polished Blackstone Bricks<br>Nether Bricks (block, fence, stairs, wall, slab, cracked, chiseled)<br>Red Nether brick (wall, stairs, slab)<br>Red Sandstone (wall, slab)<br>Red Sand<br>Cut Red Sandstone Slab<br>Smooth Red Sandstone (block, stairs, slab) | ![strength] x1 ![earth] x1 ![power] -x1 ![blood] x3 ![darkness] x2 |
 
+</details>
 
 [life]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/life.png "Life Trait"
 [kindness]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/kindness.png "Kindness Trait"
