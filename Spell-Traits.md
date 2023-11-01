@@ -170,8 +170,32 @@ Traits belong to different groups, which affects their alignment (how much corru
 
 </details>
 
+<details>
+<summary>Underworld items</summary>
+
 #### Underworld Items
 
+| Item ID(s)                    | Traits                                       |
+| ----------------------------- | -------------------------------------------- |
+| `minecraft:items/underworld/clothing` |
+| Netherite Helmet<br>Netherite Chestplate<br>Netherite Leggings<br>Netherite Boots | ![strength] x12 ![earth] -x0.5 ![generosity] -x1 ![blood] x2 ![darkness] x9 |
+| `minecraft:items/underworld/organic_plant_derived_artificial` |
+| Crimson Sign<br>Warped Sign | ![order] x1 ![knowledge] x3 ![blood] x4 ![darkness] x2 |
+| `minecraft:items/underworld/organic_plant_derived` |
+| Nether Wart<br>Warped Funfus on a Stick | ![darkness] x2 ![blood] x8 |
+| `minecraft:items/underworld/refined_rocks_and_rock_derived` |
+| Netherite Ingot | ![power] x7 ![order] x6 ![strength] x5 ![darkness] x7 |
+| Netherite Scrap | ![power] x1 ![order] x1.5 ![strength] x1 ![darkness] x8 |
+| Glowstone Dust | ![fire] x0.5 |
+| Nether Brick | ![earth] -x1 ![chaos] x1 ![darkness] x3 |
+| Blaze Rod | ![fire] x3.5 |
+| Ghast Tear | ![water] x0.1 ![darkness] x5 |
+| `minecraft:items/underworld/tools` |
+| Netherite Shovel<br>Netherite Pickaxe<br>Netherite Axe<br>Netherite Hoe | ![order] -x2 ![kindness] -x3 ![strength] x13 ![darkness] x9 |
+| `minecraft:items/underworld/weapons` |
+| Netherite Sword | ![order] -x2 ![kindness] -x3 ![strength] x13 ![darkness] x9 ![blood] x4 |
+
+</details>
 
 <details>
 <summary>Overworld Blocks</summary>
