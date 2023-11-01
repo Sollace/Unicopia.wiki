@@ -43,6 +43,126 @@ Traits belong to different groups, which affects their alignment (how much corru
 
 ### Vanilla Items
 
+#### Overworld Items
+
+| Item ID(s)                    | Traits                                       |
+| ----------------------------- | -------------------------------------------- |
+| `minecraft:items/overworld/banners` |
+| Banner (all colours)          | ![order] x1 ![knowledge] x4 ![happiness] x1  |
+| `minecraft:items/overworld/chaotic` |
+| Gunpowder<br>Bow<br>Tnt Minecart    | ![chaos] x5 |
+| `minecraft:items/overworld/clothing_bloody` |
+| Saddle<br>Leather Helmet<br>Leather Chestplate<br>Leather Leggings<br>Leather Boots<br>Leather Horse Armor | ![blood] x1 ![strength] x5 |
+| `minecraft:items/overworld/clothing_selfish` |
+| Diamond Helmet<br>Diamond Chestplate<br>Diamond Leggings<br>Diamond Boots<br>Diamond Horse Armor<br>Golden helmet<br>Golden Chestplate<br>Golden Leggings<br>Golden Boots<br>Golden Horse Armor | ![strength] x10 ![earth] x0.5 ![generosity] -x1 |
+| `minecraft:items/overworld/clothing_weak` |
+| Chainmail Helmet<br>Chainmail Chestplate<br>Chainmail Leggings<br>Chainmail Boots | ![strength] x3 |
+| `minectaft:items/overworld/clothing` |
+| Iron Helmet<br>Iron Chestplate<br>Iron Leggings<br>Iron Boots<br>Iron Horse Armor | ![strength] x3 ![earth] x0.5 |
+| `minecraft:items/overworld/edible_cooked_meat` |
+| Cooked Chicken<br>Cooked Beef<br>Fermented Spider Eye<br>Cooked Mutton<br>Cooked Cod<br>Cooked Salmon<br>Cooked Porkchop<br>Cooked Rabbit<br>Rabbit Stew | ![famine] -x0.5 ![life] -x1 ![knowledge] x2 |
+| `minecraft:items/overworld/edible_plant_based_and_modified` |
+| Golden Apple<br>Encanted Golden Apple<br>Golden Carrot<br>Honey Bottle | ![order] x9 ![happiness] x10 ![strength] x7 ![focus] x14 |
+| `minecraft:items/overworld/edible_plant_based` |
+| Apple | ![life] x3 |
+| Bread | ![earth] x3 ![kindness] x1 |
+| Carrot on a Stick | ![chaos] x1 |
+| Mushroom Stew | ![order] x2 ![life] x1 |
+| Chorus Fruit | ![chaos] x2 |
+| Popped Chorus Fruit | ![chaos] x3 |
+| Beetroot | ![strength] x1 ![earth] x1 |
+| Pumpkin Pie | ![happiness] x2 |
+| Dried Kelp | ![life] -x1 ![rot] x0.03 |
+| Beetroot Soup | ![earth] x1 |
+| Suspicious Stew | ![chaos] x3  ![happiness] -x1 |
+| Baked Potato | ![earth] x2 |
+| Poisonous Potato | ![earth] x2 ![poison] x1 |
+| Melon Slice | ![life] x1 |
+| Cookie | ![happiness] x6 |
+| `minecraft:items/overworld/edible_raw_meat_from_sea` |
+| Cod<br>Salmon<br>Tropical Fish | ![life] x1 ![famine] -x2 ![water] x5 |
+| `minecraft:items/overworld/edible_raw_meat_poisoned` |
+| Spider Eye<br>Rotten Flesh | ![blood] x1 ![famine] x2 ![poison] x4 |
+| `minecraft:items/overworld/edible_raw_meat` |
+| Beef<br>Rabbit<br>Porkchop<br>Chicken<br>Mutton | ![blood] x1 ![famine] -x2 |
+| `minecraft:items/overworld/from_the_ground` |
+| Brick<br>Clay Ball<br>Prismarine Shard<br>Prismarine Crystals | ![earth] x4 |
+| `minecraft:items/overworld/from_the_sky_with_kindness` |
+| Feather | ![kindness] x8 ![air] x9 |
+| `minecraft:items/overworld/from_the_sky` |
+| Scute<br>Arrow<br>Fishing Rod<br>End Crystal<br>Spectral Arrow<br>Tipped Arrow<br>Splash Potion<br>Dragon Breath<br>Lingering potion<br>Phantom Membrane | ![air] x4 |
+| `minecraft:items/overworld/full_o_death` |
+| Pufferfish<br>Bone<br>Rabbit Foot<br>Shulker Shell<br>Leather | ![blood] x5 ![darkness] x9 ![rod] x1 |
+| `minecraft:items/overworld/full_o_flame_from_ground` |
+| Flint<br>Flint and Steel<br>Coal | ![fire] x3 ![earth] x2 |
+| `minecraft:items/overworld/full_o_flame_from_organic` |
+| Charcoal | ![fire] x2 ![earth] x3 |
+| `minecraft:items/overworld/full_o_flame` |
+| Fire Charge<br>Lava Bucket<br>Blaze Powder<br>Magma Cream<br>Glistering Melon Slice<br>Furnace Minecart | ![fire] x5 |
+| `minecraft:items/overworld/full_o_ice` |
+| Powder Snow Bucket<br>Snowball | ![water] x6 ![ice] x3 |
+| `minecraft:items/overworld/full_o_life_wet` |
+| Milk Bucket<br>Pufferfish Bucket<br>Salmon Bucket<br>Cod Bucket<br>Tropical Fish Bucket<br>Axolotl Bucket | ![water] x5 ![life] x5 |
+| `minecraft:items/overworld/full_o_life` |
+| Pumpkin Seeds<br>Bettroot Seeds<br>Melon Seeds<br>Cocoa Beans<br>Egg<br>Wheat Seeds<br>Wheat<br>Bone Meal<br>Honeycomb | ![life] x10 ![earth] x2 |
+| `minecraft:items/overworld/full_o_water` |
+| Water Bucket | ![water] x7 |
+| `minecraft:items/overworld/intellectual_objects_enchanted` |
+| Experience Bottle<br>Firework Rocket<br>Firework Star<br>Enchanted Book | ![knowledge] x9 ![order] x5 ![focus] x8 ![power] x2 |
+| `minecraft:items/overworld/intellectual_objects_focused` |
+| Potion<br>Glass Bottle<br>Eye of Ender | ![knowledge] x9 ![focus] x9 |
+| `minecraft:items/overworld/intellectual_objects_ordered` |
+| Minecart<br>Chest Minecart<br>Hopper Minecart<br>Bucket | ![knowledge] x9 ![order] x9 |
+| `minecraft:items/overworld/intellectual_objects_studicious` |
+| Banner Pattern (all variants)<br>Map<br>Item Frame<br>Written Book<br>Filled Map<br>Clock<br>Spyglass<br>Compass | ![knowledge] x9 ![order] x3 |
+| `minecraft:items/overworld/intellectual_objects_unusual` |
+| Glowing Item Frame<br>Ender Pearl | ![knowledge] x7 ![chaos] x1 |
+| `minecraft:items/overworld/intellectual_objects` |
+| Loom<br>Lead<br>Writeable Book<br>Dyes (all colours) | ![knowledge] x7 ![order] x5 |
+| `minecraft:items/overworld/organic_plant_derived_artificial` |
+| Bowl<br>String<br>Paper<br>Bundle<br>Sign (all variants)<br>Boat (all variants)<br>Rabbit Hide | ![order] x1 ![knowledge] x3 |
+| `minecraft:items/overworld/refined_rocks_and_rock_derived` |
+| Diamond | ![strength] x10 |
+| Emerald | ![generosity] -x2 |
+| Quartz | ![earth] x1.3 ![strength] -x1 ![darkness] x1 |
+| Amethyst Shard | ![earth] -x0.1 ![order] x9 |
+| Lapis Lazuli | ![power] x4 ![order] x5 |
+| Raw Iron | ![focus] x2 ![earth] -x0.7 ![strength] x4 |
+| Raw Copper | ![focus] x1.5 ![earth] -x0.7 ![strength] x4 |
+| Raw Gold | ![focus] x0.5 ![earth] -x1.9 ![strength] -x2 ![order] x7 |
+| Gold Nugget | ![earth] x0.1 ![chaos] x1 ![happiness] x1 |
+| Iron Nugget | ![earth] x0.1 ![chaos] x1 ![generosity] x1 |
+| Iron Ingot | ![focus] x7 ![earth] -x2 ![strength] x12 |
+| Copper Ingot | ![focus] x6 ![earth] -x2 ![strength] x11 |
+| Gold Ingot | ![focus] x2 ![earth] -x2.9 ![strength] -x1 ![order] x8 |
+| `minecraft:items/overworld/special` |
+| Nether Star | ![power] x19 |
+| Armor Stand | ![power] x9 |
+| Name Tag | ![knowledge] x10 |
+| Book | ![knowledge] x1 |
+| Shield | ![strength] x15 |
+| Sugar | ![happiness] x1 |
+| Totem of Undying | ![generosity] x16 |
+| Heart of the Sea | ![kindness] x17 |
+| Elytra | ![power] x1 ![focus] x2 ![air] x5 |
+| Turtle Helmet | ![strength] x4 ![darkness] x1 |
+| Stick | ![earth] x1 |
+| Slime Ball | ![rot] x2 |
+| Ink Sac | ![darkness] x4 |
+| Glow Ink Sac | ![focus] x1 ![chaos] x3 |
+| Nautilus Shell | ![water] x6 ![life] x3 |
+| `minecraft:items/overworld/tools` |
+| Shears<br>Pickaxe (all variants)<br>Shovel (all variants)<br>Axe (all variants)<br>Hoe (all variants) | ![order] -x2 ![kindness] x1 ![strength] x3 |
+| `minecraft:items/overworld/uplifting_intellectual_trinkets` |
+| Painting | ![happiness] x7 ![knowledge] x7 ![order] x4 ![focus] x2 |
+| `minecraft:items/overworld/uplifting_trinkets` |
+| Music Disc (all variants) | ![happiness] x7 ![focus] x2 |
+| `minecraft:items/overworld/weapons` |
+| Sword (all variants)<br>Trident<br>Crossbow | ![order] -x2 ![kindness] -x8 ![blood] x2 |
+
+
+#### Underworld Items
+
 #### Overworld Blocks
 
 | Item ID(s)                    | Traits                                       |
