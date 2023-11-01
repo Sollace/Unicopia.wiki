@@ -13,6 +13,8 @@ Traits belong to different groups, which affects their alignment (how much corru
 
 ## All Item Traits
 
+### Unicopia's Items
+
 | Item ID(s)                    | Traits                                       | Item ID(s)                                                                         | Traits                             |
 | ----------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------- |
 |  `unicopia:from_the_sky`      |                                              |  `unicopia:organic_plant_derived`                                                  |
@@ -39,6 +41,7 @@ Traits belong to different groups, which affects their alignment (how much corru
 | Juice                         | ![chaos] -x1 ![darkness] -x9                 | Weird Rock                                                                         | ![earth] x16 ![chaos] x9           |
 | Burned Juice                  | ![chaos] -x1 ![darkness] -x19                | Rock Stew                                                                          | ![earth] x9 ![chaos] x16           |
 
+### Vanilla Items
 
 [life]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/life.png "Life Trait"
 [kindness]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/kindness.png "Kindness Trait"
