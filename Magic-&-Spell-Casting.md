@@ -4,14 +4,16 @@ Some of the tribes in Unicopia have magical abilities, though not all of them fu
 
 ## Part 1: The Magic Within
 
+<img align="right" src="https://github.com/Sollace/Unicopia/assets/6429283/aa2dd1af-97c8-4e94-9d55-c59d1303b5db" alt="Ability HUD" />
+
 Unicopia's magic system is partially inspired by the magic systems of mods like Equivalent Exchange II with some unique aspects tied into the lore of the mod. Any Unicorn starting off will always have two basic spells available in their arsenal.
 
 One magic spell for protection: The shield.
 And another intrinsic ability: Teleportation.
 
-The shield spell can be toggled with your primary ability and will, predictably, produce a spherical shield around you to protect your both.
+The shield spell can be toggled with your primary ability (by default the R key) and will, predictably, produce a spherical shield around you to protect your both.
 
-The teleportation spell acts as an ability and can be trigerred using your tertiary ability key to instantly travel to the location under your crosshair, assuming it is within your maximum teleportation distance.
+The teleportation spell acts as an ability and can be triggered using your secondary ability (by default the G key) to instantly travel to the location under your crosshair, assuming it is within your maximum teleportation distance.
 
 Both consume mana, which you can learn more about in its specific section (TODO).
 
@@ -53,6 +55,8 @@ TODO Needs expansion
 ## Part 2: Basics of Spellcrafting
 
 One of the things you'll notice in the spellbook is a hexagonal crafting grid. This is where you'll be spending most of your time throwing items into to create and customise your spells, and though it may seem complicated at first, it's really straight forward once you start unlocking things.
+
+<img align="right" src="https://github.com/Sollace/Unicopia/assets/6429283/89247e4d-855e-44a8-b664-b41ca8536015" alt="Spellboom Crafting Interface" width="50%" />
 
 To start, all spell recipes require two types of inputs:
 1. A base material
