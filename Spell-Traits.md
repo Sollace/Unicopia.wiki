@@ -33,12 +33,11 @@ Traits belong to different groups, which affects their alignment (how much corru
 | Cooked Zap Apple              | ![chaos] x10                                 | `unicopia:from_the_ground`                                                         |
 | Daffodile Daisy Sandwich      | ![life] x2 ![earth] x1                       | Crystal Heart                                                                      | ![order] x19 ![power] x17          |
 | Hay Burger                    | ![life] x2 ![earth] x1                       | Crystal Shard                                                                      | ![order] x2 ![power] x6            |
-| Hay Fries                     | ![life] x1 ![earth] x2                       | Crystal Shard                                                                      | ![order] x2 ![power] x6            |
-| Wheat Worms                   | ![life] x4 ![earth] x6                       | Gemstone                                                                           | ![order] x1 ![power] -x1           |
-| Cider                         | ![chaos] x1 ![darkness] x1                   | Pebbles                                                                            | ![earth] x3                        |
-| Juice                         | ![chaos] -x1 ![darkness] -x9                 | Rock                                                                               | ![earth] x6                        |
-| Burned Juice                  | ![chaos] -x1 ![darkness] -x19                | Weird Rock                                                                         | ![earth] x16 ![chaos] x9           |
-|                               |                                              | Rock Stew                                                                          | ![earth] x9 ![chaos] x16           |
+| Hay Fries                     | ![life] x1 ![earth] x2                       | Gemstone                                                                           | ![order] x1 ![power] -x1           |
+| Wheat Worms                   | ![life] x4 ![earth] x6                       | Pebbles                                                                            | ![earth] x3                        |
+| Cider                         | ![chaos] x1 ![darkness] x1                   | Rock                                                                               | ![earth] x6                        |
+| Juice                         | ![chaos] -x1 ![darkness] -x9                 | Weird Rock                                                                         | ![earth] x16 ![chaos] x9           |
+| Burned Juice                  | ![chaos] -x1 ![darkness] -x19                | Rock Stew                                                                          | ![earth] x9 ![chaos] x16           |
 
 
 [life]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/life.png "Life Trait"
