@@ -82,7 +82,7 @@ Traits belong to different groups, which affects their alignment (how much corru
 | `minecraft:blocks/overworld/refined_ores` |
 | Coal Block<br>Emerald Block<br>Iron Block<br>Gold Block<br>Diamond Block<br>Netherite Block<br>Copper Blocks (all variants)<br>Copper Stairs (all variants)<br>Copper Slabs (all variants) | ![strength] x1 ![earth] x1 ![knowledge] x2 |
 | `minecraft:blocks/overworld/refined_rocks_and_rock_derived` |
-| Polished Granite (block, stairs, slab)<br>Polished Diorite (block, stairs, slab)<br>Polished Andestie (block, stairs, slab)<br>Polished Deepslate (block, stairs, slab, wall)<br>Chiseled Stone Bricks<br>Chiseled Deepslate | ![strenth] x5 ![earth] x2 ![power] -x2 ![knowledge] x2 |
+| Polished Granite (block, stairs, slab)<br>Polished Diorite (block, stairs, slab)<br>Polished Andestie (block, stairs, slab)<br>Polished Deepslate (block, stairs, slab, wall)<br>Chiseled Stone Bricks<br>Chiseled Deepslate | ![strength] x5 ![earth] x2 ![power] -x2 ![knowledge] x2 |
 | `minecraft:blocks/overworld/rocks_and_rock_derived_with_life` |
 | Mossy Stone Bricks (block, wall, stairs, slab) | ![strength] x2 ![earth] x1 ![power] -x2 ![life] x1 |
 | `minecraft:blocks/overworld/rocks_and_rock_derived` |
