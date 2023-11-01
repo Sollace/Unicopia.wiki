@@ -100,7 +100,7 @@ Traits belong to different groups, which affects their alignment (how much corru
 | `minecraft:items/overworld/from_the_sky` |
 | Scute<br>Arrow<br>Fishing Rod<br>End Crystal<br>Spectral Arrow<br>Tipped Arrow<br>Splash Potion<br>Dragon Breath<br>Lingering potion<br>Phantom Membrane | ![air] x4 |
 | `minecraft:items/overworld/full_o_death` |
-| Pufferfish<br>Bone<br>Rabbit Foot<br>Shulker Shell<br>Leather | ![blood] x5 ![darkness] x9 ![rod] x1 |
+| Pufferfish<br>Bone<br>Rabbit Foot<br>Shulker Shell<br>Leather | ![blood] x5 ![darkness] x9 ![rot] x1 |
 | `minecraft:items/overworld/full_o_flame_from_ground` |
 | Flint<br>Flint and Steel<br>Coal | ![fire] x3 ![earth] x2 |
 | `minecraft:items/overworld/full_o_flame_from_organic` |
