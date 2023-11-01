@@ -43,6 +43,75 @@ Traits belong to different groups, which affects their alignment (how much corru
 
 ### Vanilla Items
 
+#### Overworld Blocks
+
+| Item ID(s)                    | Traits                                       |
+| ----------------------------- | -------------------------------------------- |
+| `minecraft:blocks/overworld/conglomerate_artificial_materials_from_ground` |
+| Cobblestone<br>Cobblestone Stairs<br>Cobblestone Slab<br>Cobblestone Wall<br>Mossy cobblestone Wall<br>Mossy cobblestone Stairs<br>Mossy cobblestone Slab<br>Cobbled deepslate Wall<br>Cobbled deepslate Stairs<br>Cobbled deepslate Slab<br>Sandstone Stairs<br>Sandstone<br>Chiseled Sandstone<br>Cut Sandstone<br>Sandstone Slab<br>Cut Sandstone Slab<br>Sandstone Wall<br>Smooth Sandstone Slab | ![earth] x1 ![chaos] x1
+| `minecraft:blocks/overworld/conglomerate_materials_from_ground` |
+| Congrete and Terracotta (all colours) | ![earth] x1 ![order] x1 ![knowledge] x4
+| `minecraft:blocks/overworld/firey_matter` |
+| Campfire<br>Soul Campfire | ![knowledge] x1 ![fire] x6 |
+| `minecraft:blocks/overworld/frozen_materials` |
+| Snow<br>Ice<br>Snow Block<br>Packed Ice<br>Blue Ice | ![ice] x3 ![water] x3 |
+| `minecraft:blocks/overworld/glass_materials` |
+| Glass<br>Tinted Glass<br>Glass Pane (all colours)<br>Stained Glass (all colours) | ![knowledge] x2 ![focus] x3 |
+| `minecraft:blocks/overworld/light_emitting_materials` |
+| Candle (all colours)<br>Soul Torch<br>Sea Lantern | ![knowledge] x2 ![fire] x1 |
+| `minecraft:blocks/overworld/living_matter` |
+| Sapling (all variants)<br>Leaves (all variants)<br>Grass<br>Fern<br>Azalea<br>Flowering Azalea<br>Seagrass<br>Sea Pickle<br>Dandelion<br>Poppy<br>Blue Orchid<br>Allium<br>Azure Bluet | ![earth] x1 ![life] x3 |
+| `minecraft:blocks/overworld/loose_materials_from_ground` |
+| Sand<br>Gravel<br>Concrete Powder (all colours) | ![earth] x1 ![chaos] x2 ![order] -x1 |
+| `minecraft:blocks/overworld/materials_from_ground` |
+| Grass Block<br>Dirt<br>Coarse Dirt<br>Podzol<br>Dirt Path<br>Clay<br>Ore (all variants)<br>Raw Ores (all variants)<br>Amethyst Block<br>Budding Amethyst<br>Block of Lapis Lazuli<br>Brick Slab<br>Bricks<br>Petrified Oak Slab<br>Amethyst Bud (all sizes)<br>Amethyst Cluster<br>Pointed Dripstone<br>Anvil (all variants)<br>Chiseled Quartz Block<br>Quartz Block<br>Quartz Bricks<br>Quartz Pillar<br>Quartz Stairs<br>Magma Block<br>Bone Block<br>Obsidian<br>Crying Obsidian<br>Prismarine<br>Prismarine Bricks<br>Dark Prismarine<br>Prismarine Stairs<br>Prismarine Brick Stairs<br>Dark Prismarine Stairs<br>Iron bars<br>Chain | ![strength] x2 ![earth] x1 ![power] -x0.5 |
+| `minecraft:blocks/overworld/mechanical_powered` |
+| Redstone Dust<br>Redstone Torch<br>Redstone Block<br>Activator Rail | ![knowledge] x1 ![power] x4 |
+| `minecraft:blocks/overworld/machanical_with_organic_components` |
+| Tnt<bt>Trapped Chest<br>Shulker Box (all colours)<br>Ladder<br>Bookshelf<br>Sculk Sensor<br>Chest<br>Crafting Table<br>Hay Block<br>Carved Pumpkin<br>Jack o lantern<br>Wooden Button (all variants)<br>Wooden Pressure Plate (all variants)<br>Wooden Door (all variants)<br>Wooden Trapdoor (all variants)<br>Wooden Fence Gate (all variants)<br>Composter<br>Barrel | ![knowledge] x1 ![order] x1 ![earth] x1 ![life] x1 |
+| `minecraft:blocks/overworld/mechanical` |
+| Level<br>Enchanting Table<br>End Rod<br>Stone Button<br>Polished Blackstone Button<br>Stone Pressure Plate<br>Polished Blackstone Pressure Plate<br>Light Weighted Pressure Plate<br>Heavy Weighted Pressure Plate<br>Ender Chest<br>Scaffolding<br>Respawn Anchor<br>Beacon<br>Piston<br>Sticky Piston<br>Torch<br>Observer<br>Hopper<br>Dispenser<br>Dropper<br>Lectern<br>Target<br>Conduit<br>Stonecutter<br>Bell<br>Lantern<br>Soul Lantern<br>Furnace<br>Smoker<br>Blast Furnace<br>Cartography Table<br>Fletching Table<br>Grindstone<br>Smithing Table<br>Lodestone<br>Brewing Stand<br>Cauldron<br>Flower Pot<br>Lightning Rod<br>Daylight Detector<br>Iron Door<br>Iron Trapdoor<br>Powered Rail<br>Detector Rail<br>Rail<br>Redstone Lamp<br>Note Block<br>Repeater<br>Comparator<br>Jukebox | ![knowledge] x3 ![order] x1 ![power] x0.5 |
+| `minecraft:blocks/overworld/organic_dead_matter` |
+| Dead Bush<br>Dead Coral Blocks (all variants)<br>Dead Coral Fans (all variants)<br>Dried Kelp Block<br>Heads and Skulls (all variants) | ![earth] x1 ![rot] x3 |
+| `minecraft:blocks/overworld/organic_plant_derived_dark` |
+| Dark Oak Leaves<br>Dark Oak Planks<br>Dark Oak Log (normal and stripped)<br>Dark Oak Wood (normal and stripped)<br>Dark Oak Slab<br>Dark oak Fence | ![earth] x2 ![life] x1 ![darkness] x1 |
+| `minecraft:blocks/overworld/organic_plant_derived` |
+| Wood Blocks (all variants except dark oak)<br>Sponge<br>Cobweb<br>Wool (all colours)<br>Kelp<br>Cake<br>Chorus Plant<br>Moss Carpet<br>Mossy Cobblestone<br>Mushroom Blocks<br>Mushroom Stew<br>Carpet (all colours)<br>Bed (all colours)<br>Slime Block<br>Honey Block<br>Honeycomb Block<br>Bee Nest<br>Beehive | ![earth] x2 ![life] x1 |
+| `minecraft:blocks/overworld/organic_wet` |
+| Wet Sponge | ![earth] x1 ![life] x1 ![water] x9 |
+| `minecraft:blocks/overworld/refined_ores` |
+| Coal Block<br>Emerald Block<br>Iron Block<br>Gold Block<br>Diamond Block<br>Netherite Block<br>Copper Blocks (all variants)<br>Copper Stairs (all variants)<br>Copper Slabs (all variants) | ![strength] x1 ![earth] x1 ![knowledge] x2 |
+| `minecraft:blocks/overworld/refined_rocks_and_rock_derived` |
+| Polished Granite (block, stairs, slab)<br>Polished Diorite (block, stairs, slab)<br>Polished Andestie (block, stairs, slab)<br>Polished Deepslate (block, stairs, slab, wall)<br>Chiseled Stone Bricks<br>Chiseled Deepslate | ![strenth] x5 ![earth] x2 ![power] -x2 ![knowledge] x2 |
+| `minecraft:blocks/overworld/rocks_and_rock_derived_with_life` |
+| Mossy Stone Bricks (block, wall, stairs, slab) | ![strength] x2 ![earth] x1 ![power] -x2 ![life] x1 |
+| `minecraft:blocks/overworld/rocks_and_rock_derived` |
+| Stone (slab, stairs, smooth)<br>Granite<br>Diorite (stairs, slab, wall)<br>Andesite (stairs, slab, wall)<br>Deepslate (stairs, slab, wall)<br>Deepslate Tile (block, slab)<br>Calcite<br>Tuff<br>Dripstone<br>Stone Bricks<br>Prismarine (slab, brick slab)<br>Smooth Quartz<br>Sandstone (smooth, stairs, slab, wall)<br>Smooth Stone<br>End Stone<br>End Stone Bricks | ![strength] x4 ![earth] x4 ![power] -x1 |
+| `minecraft:blocks/overworld/unusual_materials_from_ground` |
+| Purpur (block, slab, pillar, stairs) | ![earth] x1 ![chaos] x8 |
+
+#### Underworld Blocks
+
+| Item ID(s)                    | Traits                                       |
+| ----------------------------- | -------------------------------------------- |
+| `minecraft:blocks/underworld/conglomerate_artificial_materials_from_ground` |
+| Red Sandstone<br>Cut Red Sandstone<br>Red Sandstone Stairs | ![darkness] x2 ![earth] -x1 ![chaos] x1 ![blood] x4 |
+| `minecraft:blocks/underworld/glowing` |
+| Glowstone | ![darkness] x2 ![earth] -x1 ![power] x2 ![blood] x4 |
+| `minecraft:blocks/underworld/light_emitting_materials` |
+| Shroomlight | ![fire] x1 ![blood] x1 ![rot] x1 |
+| `minecraft:blocks/underworld/loose_materials_from_ground` |
+| Soul Sand | ![darkness] x2 ![earth] -x1 ![chaos] x2 ![order] -x1 ![blood] x4 |
+| `minecraft:blocks/underworld/materials_from_the_ground` |
+| Netherack<br>Soul Soil<br>Basalt<br>Polished Basalt<br>Smooth Basalt<br>Red Nether Bricks<br>Nether Gold Ore<br>Nether Quartz Ore<br>Ancient Debris | ![darkness] x2 ![earth] -x1 ![power] -x0.5 ![blood] x4 |
+| `minecraft:blocks/underworld/organic_plant_derived` |
+| Warped Wood (planks, slab, pressure plate, button, door, trapdoor, fence gate, stem, hyphae, fungus, roots)<br>Crimson Wood (planks, slab, pressure plate, button, door, trapdoor, fence gate, stem, hyphae, fungus, roots)<br>Nether Wart Block<br>Warped Nether Wart Block | ![earth] x3 ![life] x1 ![blood] x3 |
+| `minecraft:blocks/underworld/refined_rocks_and_rock_derived` |
+| Chiseled Red Sandstone | ![strength] x5 ![earth] x2 ![power] -x2 ![knowledge] x2 ![darkness] x3 |
+| `minecraft:blocks/underworld/rocks_and_rock_derived` |
+| Blackstone (block, slab, stairs, wall)<br>Polished Blackstone (block, slab, stairs, wall, bricks)<br>Cracked Polished Blackstone Bricks<br>Nether Bricks (block, fence, stairs, wall, slab, cracked, chiseled)<br>Red Nether brick (wall, stairs, slab)<br>Red Sandstone (wall, slab)<br>Red Sand<br>Cut Red Sandstone Slab<br>Smooth Red Sandstone (block, stairs, slab) | ![strength] x1 ![earth] x1 ![power] -x1 ![blood] x3 ![darkness] x2 |
+
+
 [life]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/life.png "Life Trait"
 [kindness]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/kindness.png "Kindness Trait"
 [happiness]: https://raw.githubusercontent.com/Sollace/Unicopia/1.20.2/src/main/resources/assets/unicopia/textures/gui/trait/happiness.png "Happiness Trait"
