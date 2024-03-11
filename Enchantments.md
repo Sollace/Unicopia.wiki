@@ -1,4 +1,4 @@
-**Current to Version: 1.2.0**
+**Current to Version: 1.3.1**
 
 Unicopia adds several unique enchantments into the game, several of which meant to either complement or work with the different tribe's unique abilities and traits.
 
@@ -16,7 +16,7 @@ When applied to a tool and held in your main hand, the tool will emit a low magi
 
 | Rarity  | Max Level | Valid For |
 | ------- | --------- | --------- |
-| Common  | 3         | Armor     |
+| Uncommon | 3         | Armor     |
 
 Padded is an armor enchantment made to help clumsy pegasi that tend to fly into things a lot. When wearing padded armor, instead of taking damage, pegasi will harmlessly bounce off of obstacles like they were nothing.
 
@@ -26,7 +26,7 @@ The strength of the bounce increases with the levels of padded armor worn.
 
 | Rarity  | Max Level | Valid For |
 | ------- | --------- | --------- |
-| Common  | 4         | Armor     |
+| Rare  | 4         | Armor     |
 
 Heavy is another armor enchantment made for pegasi, though it works just the same for everyone else! Wearing heavy armor reduces your movement speed but makes it less likely to be thrown around by magic effects like portals and vortices.
 
@@ -75,13 +75,13 @@ Players, thankfully, are smart enough to be immune to it. Just stay away from an
 
 Poisoned Joke is an enchantment taking after the, rather similarly name, Poisoned Joke plant. It's a mild curse that tries to play practical jokes on anyone who wears it. However, as it is mainly limited to scary noises, it's considered "not that funny".
 
-# Stressful
+# Stressed
 
 | Rarity       | Max Level | Valid For |
 | ------------ | --------- | --------- |
-| Rare         | 3         | Any       |
+| Very Rare    | 3         | Any       |
 
-Stressful is a curse enchantment that causes the player to feel extreme anxiety whilst holding any items it is on. This manifests as a shaking screen, but may have other effects further down the line.
+Stressed is a curse enchantment that causes the player to feel extreme anxiety when a hostile mob is in the vicinity whilst they are holding any item is it on. The distance to which it can detect mobs increases with the level of the enchantment, and whenever the player becomes visible to any mobs within range their screen will begin to shake warning them of iminent danger.
 
 # Clingy
 
