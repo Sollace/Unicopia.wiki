@@ -16,7 +16,7 @@ Listed below is a table describing all of the different possible diets and foods
 | ----------- | ------------------------------- | ----------- |
 | Omnivore    | Humans                          | Can eat all normal food items. Unchanged from the base game |
 | Herbavore   | Earth Ponies                    | Can eat fruits and vegitables, baked goods, as well as anything from the Forraging category |
-| Pescatarian | Pegasi                          | Contains anything Herbavores can eat, with the includion of cooked and raw fish |
+| Pescatarian | Pegasi                          | Contains anything Herbavores can eat, with the inclusion and preference towards cooked and raw fish |
 | Loveavore   | Changelings                     | Can ony eat love-based food sources. Though they can eat other food items, it makes them sick and they're required to feed on love to remove the effects. |
 | Carnivore   | Bat Ponies                      | Can eat anything Herbavores can eat, with the inclusion of meat, bugs, and insects |
 
