@@ -16,7 +16,7 @@ See [Magic & Spell Casting](Magic-&-Spell-Casting) for more information.
 
 Pegasi are the lightest of all of the tribes, but they make up for that with their incredible speed. They have a [Pescatarian](Food-&-Pony-Diets) which allows them to eat fish in addition to the normal vegetarian diet, and they can fly without needing for any extra-magical assitance.
 
-Since they do not have magical abilities of their own, like Earth Ponies, Pegasi must use Grogar's Bell to recharge items that require magic, and [Magic Staffs](Magic-Staffs) in order to cast heavily limited forms of the typical magic spells available to unicorns.
+Since they do not have magical abilities of their own, like Earth Ponies, Pegasi must use [Grogar's Bell](Artefacts#grogars-bell) to recharge items that require magic, and [Magic Staffs](Magic-Staffs) in order to cast heavily limited forms of the typical magic spells available to unicorns.
 
 # Earth Ponies
 
