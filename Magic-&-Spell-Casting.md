@@ -6,12 +6,28 @@ Some of the tribes in Unicopia have magical abilities, though not all of them fu
 
 <img align="right" src="https://github.com/Sollace/Unicopia/assets/6429283/aa2dd1af-97c8-4e94-9d55-c59d1303b5db" alt="Ability HUD" />
 
-Unicopia's magic system is partially inspired by the magic systems of mods like Equivalent Exchange II with some unique aspects tied into the lore of the mod. Any Unicorn starting off will always have two basic spells available in their arsenal.
+Unicopia's magic system is partially inspired by the magic systems of mods like Equivalent Exchange II with some unique aspects tied into the lore of the mod. Any Unicorn starting off will always have two basic spells, and an intrinsic ability available in their arsenal.
 
-One magic spell for protection: The shield.
-And another intrinsic ability: Teleportation.
+By defualt the spells given to unicorns when they start are:
 
-The shield spell can be toggled with your primary ability (by default the R key) and will, predictably, produce a spherical shield around you to protect your both.
+1. Shield Spell
+2. Catapult Spell
+
+The intrinsic ability is Teleportation.
+
+## Shield Spell
+
+The shield spell can be toggled with your primary ability (by default the R key) and will, predictably, produce a spherical shield around you to protect your body.
+
+## Catapult Spell
+
+The catapult spell can be selected by holding shift to switch the target marker (arrow) to point to the second gem icon in the hud, and then toggled using the primary ability (by default the R key). When casting, the catapult spell will produce a beam of energy that will cause any block it collides with to be launched into the air.
+
+Repeating the action on a block that is already flying will push it in the direction of the beam.
+
+Casting catapult with the primary ability is slow, though, so you may want to switch modes to shooting instead (by default Page Up/Page Down). Shooting functions the same as casting, but it will prefer to produce a projectile rather than try to cast the spell on your body or at your location. Certain spells will perform different actions when used as one versus the other. 
+
+## Teleportation
 
 The teleportation spell acts as an ability and can be triggered using your secondary ability (by default the G key) to instantly travel to the location under your crosshair, assuming it is within your maximum teleportation distance.
 
