@@ -157,9 +157,35 @@ As a non-unicorn, other tribes without magical abilities need to find [another w
 
 # Dragon Breath Scroll
 
+The Dragon Breath Scroll is an item for long-distance communication. It allow you to send items to a specific player or nametagged entity instantly no matter how far they are away.
+
+## Using
+
+To use the scroll, you first need to rename the item in an anvil with the name of whoever you want to send the item two. Once you've done that, you just have to right-click with the scroll in your main hand to send whatever is in your offhand to the recipient. After a short while the item will appear near the player/entity in burst of flames.
+
+Some items have special actions when sent through the dragon breath scroll.
+
+i.e. Sending an anvil to a player will drop it on their head.
+
 # Grogar's Bell
 
+Grogar's Bell is an artefact found occassionally in mineshaft chests and abandoned cities underground.
+
+## Using
+
+The bell can be charged with magic by right-clicking mobs to drain their energy, which will leave them innert whilst filling the bell.
+
+Once a bell has been filled, the player can right-click with the bell in their hand again to use it on themselves to refill their own mana, or to recharge the Wings of Icarus.
+
+## Interactions
+
+The bell has direct interactions with the alicorn amulet. If both are stored in the same location, the alicorn amulet may drain mana from the bell.
+
 # Meadowbrook's Staff
+
+Meadowbrook's Staff is a large stick. You can smack things with it.
+
+It's also useful for getting around restrictions on opening and closing [Crystal Doors]](Crystal-Door)
 
 # Spellbook
 
