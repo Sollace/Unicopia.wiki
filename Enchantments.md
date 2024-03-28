@@ -110,3 +110,15 @@ You and your tools form a bond that transends life and death. Any items on your 
 
 Your tool is filled with a verosious hunger. What does it hunger for? Drops!
 Any items dropped by mining with this tool are consumed and converted into pure experience.
+
+
+# Consumption
+
+
+| Rarity       | Max Level | Valid For |
+| ------------ | --------- | --------- |
+| Uncommon     | 1         | All items that take damage |
+
+Your tool is gifted with the touch of a pegasus. Anyone who holds it can interact with and place cloud blocks.
+
+**Combine with feather falling boots to allow walking on clouds too**
