@@ -62,6 +62,21 @@ The crystal heart has to be crafted by placing [crystal shards](Materials#Crysta
 
 The crystal heart can be placed down by right-clicking with it on any solid supporting block however, much like the beacon block, its abilities will only activate if it is placed in a specially crafted altar constructed out of other crystal-like blocks.
 
+Once activated, the crystal heart will begin distributing health between the entities within its range, pulling from hostile mobs in order to heal players and allies that are in need.
+
+The Crystal Heart will consider all of the following as allies to the player:
+- Horse and Ping (when saddled)
+- Cat, Wolf, and Parrot (when tamed)
+- Creeper (when tamed by an earth pony)
+- Villagers, Wandering Traders
+
+In terms of mods, it will also consider any entities that match the following criteria:
+- anything that has the ability to be saddled (implements Saddleable or extends one of the above)
+- anything that can be samed (extends TameableEntity or one of the above)
+- anything that is a merchant (extends MarchantEntity
+
+Note that health is distributed **equally** between all target entities within range, so the more you have the less effective the heart will be without getting more hostile mobs to balance the supply. Mobs at full health are not counted towards the demand.
+
 ### Altar Construction
 
 <img align="right" src="https://github.com/Sollace/Unicopia/assets/6429283/f6d4f0d1-6073-4c3a-a1f0-c88951cb3881" width="30%" />
