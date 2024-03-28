@@ -112,7 +112,7 @@ Your tool is filled with a verosious hunger. What does it hunger for? Drops!
 Any items dropped by mining with this tool are consumed and converted into pure experience.
 
 
-# Consumption
+# Feather Touch
 
 
 | Rarity       | Max Level | Valid For |
