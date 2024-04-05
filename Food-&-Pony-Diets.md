@@ -9,12 +9,12 @@ Categories also provided conventional alternatives that they pull from, to allow
 
 Each pony race has a slightly different diet and different foods they can and cannot eat. Certain foods are also edible but have certain side effects specific to them.
 
-# Unicorns:
+### Unicorns:
  - have a general even preference of foods
  - Improved benefits from cooking their food before eating it
  - Can still eat raw and rotten but at a reduced yield
 
-# Earth Ponies:
+### Ponies:
  - Are vegans
  - They get the most from foraging
  - Pastries are their passion
@@ -22,38 +22,38 @@ Each pony race has a slightly different diet and different foods they can and ca
  - They have a sweet tooth and prefer candy, desserts, and rocks
  - Candy and rocks gives them a massive saturation boost. Maybe too much?
 
-# Pegasus
+### Pegasus
  - prefer fish over other food sources
  - Cannot eat love, or raw/rotten meat
  - Can eat raw and rotten fish but still prefers if they are cooked
  - Can safely eat fresh and cooked fish with no ill effects
  - Is less affected when eating rotten fish
 
-# Bat Ponies:
+### Bat Ponies:
  - prefer cooked foods over raw, and meat/insects over fish
  - Doesn't like baked goods but really likes meats, fish, and insects
  - Gets food poisoning from eating rotten and raw meat
  - Can eat cooked meat and insects without negative effects
  - Becomes hyper when eating mangoes
 
-# Kirins:
+### Kirins:
  - Much like Earth Ponies, Kirins must cook their meat before they eat it
  - Cannot eat love, or raw/rotten meats and fish
  - Can eat cooked meat and insect without negative effects
  - Can eat blinding, prickly, strengthening, and glowing foraged foods without negative effects
 
-# Changelings:
+### Changelings:
  - like meat and fish but really prefer feasting on ponies' love directly from the tap
  - Doesn't like baked goods but really likes meats, fish, and insects
  - Can eat fish, meat, insects, and love without negative effects
  - Gets sick when eating foraged plants and vegetables
 
-# Hippogriffs:
+### Hippogriffs:
  - like fish, nuts, and seeds
  - Can eat fish and prickly foods without negative effect
  - Gains more health from pinecones
 
-# Seaponies:
+### Seaponies:
  - can eat seaweed, kelp, shells, and other undersea foods
  - Can eat fish without negative effect
  - Gains more health from pinecones
