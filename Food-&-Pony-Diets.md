@@ -1,4 +1,4 @@
-**Current to Version: 1.2.0**
+**Current to Version: 1.3.4**
 
 This page serves as a detailed description of all of the dietary functions and features add the to the game by Unicopia. It can be used as a guide to figure out which items a particular tribe can eat and which effects one can expect from them. Each category is also annotated with the names of the items tags used to populate those categories, so other mods and datapack creators have the option to add their own items to those lists and integrate with Unicopia.
 
@@ -9,48 +9,54 @@ Categories also provided conventional alternatives that they pull from, to allow
 
 Each pony race has a slightly different diet and different foods they can and cannot eat. Certain foods are also edible but have certain side effects specific to them.
 
-Listed below is a table describing all of the different possible diets and foods associated to them.
+# Unicorns:
+ - have a general even preference of foods
+ - Improved benefits from cooking their food before eating it
+ - Can still eat raw and rotten but at a reduced yield
 
+# Earth Ponies:
+ - Are vegans
+ - They get the most from foraging
+ - Pastries are their passion
+ - If they must eat meat, they have to cook it and not let it spoil.
+ - They have a sweet tooth and prefer candy, desserts, and rocks
+ - Candy and rocks gives them a massive saturation boost. Maybe too much?
 
-| Diet Name   | Most Commonly Associated With   | Description |
-| ----------- | ------------------------------- | ----------- |
-| Omnivore    | Humans                          | Can eat all normal food items. Unchanged from the base game |
-| Herbavore   | Earth Ponies                    | Can eat fruits and vegitables, baked goods, as well as anything from the Forraging category |
-| Pescatarian | Pegasi                          | Contains anything Herbavores can eat, with the inclusion and preference towards cooked and raw fish |
-| Loveavore   | Changelings                     | Can ony eat love-based food sources. Though they can eat other food items, it makes them sick and they're required to feed on love to remove the effects. |
-| Carnivore   | Bat Ponies                      | Can eat anything Herbavores can eat, with the inclusion of meat, bugs, and insects |
+# Pegasus
+ - prefer fish over other food sources
+ - Cannot eat love, or raw/rotten meat
+ - Can eat raw and rotten fish but still prefers if they are cooked
+ - Can safely eat fresh and cooked fish with no ill effects
+ - Is less affected when eating rotten fish
 
-### Dietary Food Types
+# Bat Ponies:
+ - prefer cooked foods over raw, and meat/insects over fish
+ - Doesn't like baked goods but really likes meats, fish, and insects
+ - Gets food poisoning from eating rotten and raw meat
+ - Can eat cooked meat and insects without negative effects
+ - Becomes hyper when eating mangoes
 
-Food items are sorted into different categories based on their sources, most of which should be fairly straight-forward. There is raw, cooked, and rotten meat, raw and cooked fish, which all contain the usual items you would assume. Categories unique to Unicopia are:
+# Kirins:
+ - Much like Earth Ponies, Kirins must cook their meat before they eat it
+ - Cannot eat love, or raw/rotten meats and fish
+ - Can eat cooked meat and insect without negative effects
+ - Can eat blinding, prickly, strengthening, and glowing foraged foods without negative effects
 
-1. Pinecone
- Contains items from the `unicopia:food_types/pinecone` and `c:pinecones` tags.
- Eating any pinecones will instantly heal the player 0.5 hearts. It's not much, but hopefully enough for Trixie to survive!
-2. Bat Pony's Delight
- Contains items from the `unicopia:food_types/bat_ponys_delight`, `c:mando`, `c:mangoes` tags.
- Bat Ponies who eat from this category will become hyperactive. They can run faster, jump higher, and be a general a nuisance. Also they regenerate. You're not getting rid of them like that.
-3. Cooked and Raw Insect
- Contains items from the `unicopia:food_types/cooked_insect`, `c:cooked_insects` and `unicopia:food_types/raw_insect`, `c:raw_insects` tags.
- Provides the bugs and insects (and butterflies) which can be eaten by Carnivore (Bat Ponies).
-4. Love
- Contains items from the `unicopia:food_types/love` tag.
- Provides the food sources for Lovavores (Changelings).
- - Love Bucket
- - Love Bottle
+# Changelings:
+ - like meat and fish but really prefer feasting on ponies' love directly from the tap
+ - Doesn't like baked goods but really likes meats, fish, and insects
+ - Can eat fish, meat, insects, and love without negative effects
+ - Gets sick when eating foraged plants and vegetables
 
-#### Cooked vs Raw
+# Hippogriffs:
+ - like fish, nuts, and seeds
+ - Can eat fish and prickly foods without negative effect
+ - Gains more health from pinecones
 
-All of the meat-like food categories are divided into a cooked and raw (and in some cases rotten) categories. The expectation is that the player should cook their food before eating it to reduce the chances of becoming sick.
-
-Thus, even if your diet allows for eating the category of food, eating raw fish or meat, instead of their cooked variants, may still cause the player to experience mild food poisoning.
-
-Exceptions to this rule are:
-
-Alicorns: Can eat raw fish
-Kirins and Changelings: Can eat raw meat
-Changelings: Can eat rotten meat
-Changelings: Gets love sickness from raw fish instead of food poisoning
+# Seaponies:
+ - can eat seaweed, kelp, shells, and other undersea foods
+ - Can eat fish without negative effect
+ - Gains more health from pinecones
 
 
 ## Foraging
