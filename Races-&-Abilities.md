@@ -20,6 +20,19 @@ Since they do not have magical abilities of their own, like Earth Ponies, Pegasi
 
 # Earth Ponies
 
+Earth ponies are the heaviest of the tribes. They have added strength and knockback resistance as well as a built-in resistance to magic that makes them harder to move and more difficult to push. An earth pony can walk through magic shields and hardened cloud structures, however slowly.
+
+They also have the ability to "harden" their stance by sneaking, which will further reduce knockback and incoming damage.
+
+Earth pony abilities include:
+1. Bucking (kicking) trees,
+   Kicking trees will dislodge any fruit hanging from it, at the cost of damaging the tree.
+   Tapping the ability key quickly will also let them dash forwards to blast their way through barriers and other mobs.
+2. Performing a ground pound
+   They slam their hooves into the ground to create a powerful shockwave that knocks back entities and damages the blocks they hit.
+3. Quickly grow or transmute crops
+   Earth ponies can use their grow ability to quickly grow or transmute crops. See [[Crop Transmutation And You]] for more details.
+
 # Changelings
 
 # Kirins
