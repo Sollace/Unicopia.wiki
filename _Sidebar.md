@@ -16,7 +16,9 @@
  - [[Magic Staffs]]
 
 ### [[Magic Spell Types|Spells]]
-#### Craftable Spells
+<details>
+<summary>Craftable Spells</summary>
+
  - [[Frost Spell]]
  - [[Chilling Breath Spell]]
  - [[Scorch Spell]]
@@ -43,7 +45,12 @@
  - [[Bubble Spell]]
  - [[Banishment Spell]]
 
-#### [[Artefacts]]
+</details>
+
+
+<details>
+<summary>[[Artefacts]]</summary>
+
  - [[Unicorn's Spellbook|Artefacts#spellbook]]
  - [[Bangle of Comradery|Artefacts#bangle-of-comradery]]
  - [[Crystal Heart|Artefacts#crystal-heart]]
@@ -53,6 +60,8 @@
  - [[Meadowbrook's Staff|Artefacts#meadowbrooks-staff]]
  - [[Alicorn Amulet|Artefacts#alicorn-amulet]]
  - [[Unicorn Amulet|Artefacts#unicorn-amulet]]
+
+</details>
 
 ### [[Commands]]
 
