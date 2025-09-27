@@ -35,7 +35,7 @@ Using the spell with a magic staff has the same effects as if its gem was used n
 
 ## Spellcrafting
 
-This spell requires a minimum of 15 of the [[Ice Trait||Spell-Traits]] to be crafted, which you can get from any vanilla items that are associated with cold and/or ice.
+This spell requires a minimum of 15 of the [[Ice Trait|Spell-Traits]] to be crafted, which you can get from any vanilla items that are associated with cold and/or ice.
 
 Eg. Ice, Packed Ice, Blue Ice, Snow, Snowballs, Ghast Tear
 
